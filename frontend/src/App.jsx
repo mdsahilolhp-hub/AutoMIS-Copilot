@@ -50,8 +50,8 @@ import {
   Line
 } from 'recharts';
 
-// FIX 5: use the same hostname as the frontend (localhost) so the session cookie is sent
-const API = 'http://localhost:8000/api';
+// API URL: local development fallback; production URL comes from Render
+const API = import.meta.env.VITE_API_URL || 'http://localhost:8000/api';
 
 // FIX 2: money() helper was used everywhere but never defined
 const money = value =>
