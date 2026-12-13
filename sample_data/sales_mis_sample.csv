@@ -1,0 +1,26 @@
+Order ID,Order Date,Region,Category,Product,Quantity,Sales,Profit,Salesperson
+1001,2026-01-03,North,Electronics,Monitor,2,24000,3600,Aarav
+1002,2026-01-05,West,Accessories,Keyboard,5,7500,1500,Diya
+1003,2026-01-08,South,Electronics,Monitor,1,12000,1800,Rohan
+1004,2026-01-10,East,Furniture,Desk,1,9500,1200,Meera
+1005,2026-01-13,North,Accessories,Mouse,10,5000,1400,Aarav
+1006,2026-01-15,West,Electronics,Monitor,3,36000,5400,Diya
+1007,2026-01-18,South,Furniture,Chair,4,16000,2400,Rohan
+1008,2026-01-21,East,Accessories,Keyboard,3,4500,900,Meera
+1009,2026-02-02,North,Electronics,Laptop,1,55000,6500,Aarav
+1010,2026-02-04,West,Furniture,Desk,2,19000,2600,Diya
+1011,2026-02-07,South,Accessories,Mouse,8,4000,1120,Rohan
+1012,2026-02-11,East,Electronics,Monitor,2,24000,3600,Meera
+1013,2026-02-14,North,Furniture,Chair,3,12000,1800,Aarav
+1014,2026-02-17,West,Accessories,Keyboard,4,6000,1200,Diya
+1015,2026-02-20,South,Electronics,Laptop,1,56000,6800,Rohan
+1015,2026-02-20,South,Electronics,Laptop,1,56000,6800,Rohan
+1017,2026-02-25,East,Furniture,Desk,1,9500,,Meera
+1018,2026-03-01,North,Accessories,Mouse,6,3000,840,Aarav
+1019,2026-03-04,West,Electronics,Monitor,2,24000,3600,Diya
+1020,2026-03-08,South,Furniture,Chair,2,8000,1200,Rohan
+1021,2026-03-12,East,Accessories,Keyboard,5,7500,1500,Meera
+1022,2026-03-16,North,Electronics,Laptop,1,57000,7000,Aarav
+1023,2026-03-19,West,Furniture,Desk,1,9500,1300,Diya
+1024,2026-03-23,South,Accessories,Mouse,9,4500,1260,Rohan
+1025,2026-03-27,East,Electronics,Monitor,1,12000,1800,Meera

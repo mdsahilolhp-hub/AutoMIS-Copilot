@@ -1,0 +1,55 @@
+
+# Python environment
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# User uploads and generated reports
+uploads/
+user_uploads/
+generated_reports/
+*.xlsx
+*.xls
+*.csv
+!sample_data/*.csv
+*.docx
+
+# Backups
+*.backup
+*Backup*/
+*backup*/
+# Backups
+*_backup
+*_backup.*
+*.bak
+*.old
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
